@@ -1,5 +1,7 @@
 # RapidPy Changer XY Control
 
+> Part of [RAPID](https://github.com/Institute-for-Rock-Magnetism/RAPID), the IRM 2G SQUID magnetometer software. This repository is pinned in RAPID at `RapidPy/changer_xy_control`; build, install and test it from a RAPID checkout ([module repositories](https://github.com/Institute-for-Rock-Magnetism/RAPID/blob/main/docs/MODULE_REPOS.md)). It has its own version and releases. License: GPL-3.0.
+
 [XYZ Control](../../docs/xyz-control-user-manual.md) replaces this panel in the installed Windows suite. The source remains available for development.
 
 RapidPy Changer XY Control is now a lightweight operator panel for the RAPID X/Y stage, built around the VB6 changer behavior but focused on motion, homing, switch state, cup calibration, and practical XY-only testing rather than sample-list management.
